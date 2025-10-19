@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+html{
+    background-color: antiquewhite;
+}
+
+.nav{
+    background-color: bisque;
+    height: auto;
+    width: 100%;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    padding: 10px;
+}
+.logo a{
+    text-decoration: none;
+    color:indigo;
+    font-size: x-large;
+    margin-left: 10px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+li{
+    list-style-type: none;
+    display: inline;
+    padding: 10px;
+}
